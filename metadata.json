@@ -1,0 +1,8 @@
+{
+  "name": "Telecom Premium Consulting - Governança Operacional",
+  "description": "Site premium para consultoria em governança operacional e auditoria técnica em telecom, utilizando o framework G.O.R.A.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
